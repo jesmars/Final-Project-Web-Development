@@ -1,0 +1,451 @@
+:root {
+      --primary: #FF8A00;   /* Orange */
+      --secondary: #2ECC71; /* Green */
+      --accent: #FF4D6D;    /* Pink */
+      --bg: #FAFAFA;        /* White */
+      --text: #222222;     /* Dark gray */
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    /* ================= HEADER ================= */
+    header {
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 70px;
+    }
+
+    .logo-name{
+      margin-right: 20em;
+      color: #e87800;
+      font-weight: bold;
+    }
+
+    .responsive-logo-name{
+      display: none;
+      margin: 0 auto;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .logo img{
+        height: 3em;
+        width: 3em;
+        border-radius: 2.2em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-weight: 500;
+    }
+
+    .btn {
+      background: var(--primary);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background: #e87800;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      padding: 90px 0;
+      background: linear-gradient(135deg, #fff5e6, #ffffff);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      margin-bottom: 25px;
+      color: #555;
+    }
+
+    .hero-img {
+      width: 100%;
+      border-radius: 18px;
+    }
+
+    /* ================= FEATURES ================= */
+    .features {
+      padding: 80px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 50px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.09);
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    /* ================= PRODUCTS ================= */
+    .products {
+      background: #fff;
+      padding: 80px 0;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      background: var(--bg);
+      border-radius: 16px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.09)
+    }
+
+    .product img {
+      width: 100%;
+      height: 75%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    
+    .responsive-btn button{
+      display: none;
+      margin: 0 auto;
+    }
+
+    /* ================= PRODUCTS PAGE ================= */
+    
+    .product-container{
+      display: flex;
+      flex-wrap: wrap;
+      text-align: center;
+      gap: 3em;
+      height:auto;
+      padding-left: 10vh;
+      padding-right: 10vh;
+    }
+
+    .products-items{
+      background:var(--bg);
+    }
+    
+    .products-items img{
+      height: 30vh;
+      width:30vh ;
+    }
+
+    .quantity-sys{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      gap: 1em;
+      border: solid #a9a9a9 2px;
+      width: 10vh;
+    }
+
+    .quantity-sys button{
+      border: none;
+      background-color: var(--bg);
+      padding: 0;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .quantity-sys input {
+      width: 3vh;
+      border: none;
+      border-left: solid #a9a9a9 2px ;
+      border-right: solid #a9a9a9 2px ;
+      text-align: center;
+      color: #e87800;
+      font-weight: 900;
+    }
+
+    .popup-btn{
+      padding: 5em;
+      text-align: center;
+    }
+
+    .popup-btn button{
+      border: none;
+      background: var(--primary);
+      color: white;
+      width: 30vh;
+      height: 5vh;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    .pop{
+      position: fixed;
+      top: 30%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: var(--primary);
+      color: white;
+      padding: 3em;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+
+    .pop a{
+      text-decoration: underline;
+    }
+
+    .pop a:hover{
+      color: #502b00;
+    }
+
+    /* ================= ABOUT PAGE ================= */
+
+    .hero-about-container{
+      padding: 90px 0;
+      background: linear-gradient(135deg, #fff5e6, #ffffff );
+      gap: 100px;
+    }
+
+
+    .hero-about-container h1{
+      font-size: 3em;
+      text-align: center;
+      font-weight: 900;
+      padding-bottom: 30px;
+    }
+
+    .hero-about-container p{
+      font-size: 1em;
+      margin: 0 auto;
+      width: 100%;
+      text-align: center;
+      padding: 10px;
+    }
+
+
+    .hero-about-container img{
+      width: 90%;
+      height: 40%;
+      border-radius: 1em;
+    }
+     
+    .who-we{
+      margin-top: 30px;
+      background-color: #fff;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      margin-bottom: 100px;
+    }
+
+    .first-box{
+      width: 70%;
+      text-align: left;
+      margin: 0 auto;
+    }
+
+    .second-box{
+      width: 100%;
+      height: 75%;
+      
+      
+    }
+
+    /* ================= CONTACT PAGE ================= */
+
+    .contact .container{
+      display: flex;
+      justify-content: center;
+      padding: 4em;
+    }
+    
+
+
+    .item-contact-2 {
+      background: var(--bg);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      padding: 5em;
+      border-radius: 1em;
+      margin-bottom: 28%;
+    }
+
+    .item-contact-2 a{
+      text-decoration: underline;
+    }
+
+
+
+    /* ================= CTA ================= */
+    .cta {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+    }
+
+    .cta .btn {
+      background: white;
+      color: var(--primary);
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      background: #1f1f1f;
+      color: #bbb;
+      padding: 40px 0;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    footer .responsive-navs{
+      display: none;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 2.3rem;
+      }
+
+      .nav-links, .logo-name{
+        display: none;
+      }
+      
+      .logo, .responsive-logo-name{
+        display: flex;
+      }
+
+      .responsive-logo-name p{
+        padding-top: 1em;
+        padding-left: 0.3em;
+      }
+
+      .product-grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr ;
+        grid-template-rows: 1fr 1fr;
+      }
+
+      footer .responsive-navs{
+        display: flex;
+        justify-content: center;
+        gap: 1em;
+        padding-bottom: 2em;
+        text-decoration: underline;
+      }
+      
+      .responsive-btn button{
+      display: block;
+      background: var(--primary);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      border: none;
+      }
+      
+      .product-container{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 1em;
+      }
+
+      .products-items img{
+        height: 70%;
+        width: 100%;
+      }
+
+      .pop{
+        width: 80%;
+      }
+
+      .who-we{
+         grid-template-columns: 1fr;
+         padding-left: 1em;
+         margin: 0 auto;
+         margin-bottom:100px ;
+      }
+
+      .who-we img{
+        width: 100%;
+        height: 75%;
+        padding: 1em;
+      }
+    }

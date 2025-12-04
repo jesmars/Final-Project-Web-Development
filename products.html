@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PennyJuice | Products</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-productpage">
+    <!-- HEADER -->
+<header>
+  <div class="container nav">
+    <div class="logo">
+      <a href="index.html"><img src="images/logo.jpg" alt="logo"></a>
+      <div class="responsive-logo-name"> <a href="index.html"><p>PennyJuice</p></a></div>
+    </div> 
+    <div class="logo-name">
+      <a href="index.html"><p>PennyJuice</p></a>
+    </div>
+    <div class="nav-links">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="policy.html">Policy</a>
+    </div>
+  </div>
+</header>
+
+<!-- PRODUCTS -->
+<section class="product-container">
+
+  <!-- 1 -->
+  <div class="products-items">
+    <img src="images/berry.webp" alt="berry">
+    <h4 class="product-name">Berry</h4>
+    <div class="quantity-sys">
+      <button class="minus">-</button>
+      <input class="quantity" type="text" min="0" max="10000" value="0">
+      <button class="plus">+</button>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="products-items">
+    <img src="images/watermelon.webp" alt="watermelon">
+    <h4 class="product-name">Watermelon</h4>
+    <div class="quantity-sys">
+      <button class="minus">-</button>
+      <input class="quantity" type="text" min="0" max="10000" value="0">
+      <button class="plus">+</button>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="products-items">
+    <img src="images/orage rasberry.webp" alt="orange raspberry">
+    <h4 class="product-name">Orange Raspberry</h4>
+    <div class="quantity-sys">
+      <button class="minus">-</button>
+      <input class="quantity" type="text" min="0" max="10000" value="0">
+      <button class="plus">+</button>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="products-items">
+    <img src="images/orange.webp" alt="orange">
+    <h4 class="product-name">Orange</h4>
+    <div class="quantity-sys">
+      <button class="minus">-</button>
+      <input class="quantity" type="text" min="0" max="10000" value="0">
+      <button class="plus">+</button>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="products-items">
+    <img src="images/red-apple.webp" alt="apple">
+    <h4 class="product-name">Red Apple</h4>
+    <div class="quantity-sys">
+      <button class="minus">-</button>
+      <input class="quantity" type="text" min="0" max="10000" value="0">
+      <button class="plus">+</button>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="products-items">
+    <img src="images/graps.webp" alt="grapes">
+    <h4 class="product-name">Grapes</h4>
+    <div class="quantity-sys">
+      <button class="minus">-</button>
+      <input class="quantity" type="text" min="0" max="10000" value="0">
+      <button class="plus">+</button>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="products-items">
+    <img src="images/white grape.webp" alt="white grape">
+    <h4 class="product-name">White Grape</h4>
+    <div class="quantity-sys">
+      <button class="minus">-</button>
+      <input class="quantity" type="text" min="0" max="10000" value="0">
+      <button class="plus">+</button>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="products-items">
+    <img src="images/pineaaple.webp" alt="pineapple">
+    <h4 class="product-name">Pineapple</h4>
+    <div class="quantity-sys">
+      <button class="minus">-</button>
+      <input class="quantity" type="text" min="0" max="10000" value="0">
+      <button class="plus">+</button>
+    </div>
+  </div>
+
+  <!-- 9 -->
+  <div class="products-items">
+    <img src="images/blue rasberry.webp" alt="blue raspberry">
+    <h4 class="product-name">Blue Raspberry</h4>
+    <div class="quantity-sys">
+      <button class="minus">-</button>
+      <input class="quantity" type="text" min="0" max="10000" value="0">
+      <button class="plus">+</button>
+    </div>
+  </div>
+
+  <!-- 10 -->
+  <div class="products-items">
+    <img src="images/strawberry.webp" alt="strawberry">
+    <h4 class="product-name">Strawberry</h4>
+    <div class="quantity-sys">
+      <button class="minus">-</button>
+      <input class="quantity" type="text" min="0" max="10000" value="0">
+      <button class="plus">+</button>
+    </div>
+  </div>
+</section>
+
+  <div class="popup-btn">
+        <button popovertarget="popup">Submit order</button>
+  </div>
+
+  <div popover id="popup" class="pop">
+       <h3>Your order has been submitted. <br> 
+We will get back to you as soon as possible. <br>
+Thankyou for ordering in PennyJuice. <br> <br>
+<a href="policy.html">Click for more info.</a>
+</h3>
+  </div>
+
+<!-- FOOTER -->
+<footer style="width: 100%;">
+  <div class="responsive-navs">
+    <a class="navlinks-responsive" href="about.html"><p>About Us</p></a>
+    <a class="navlinks-responsive" href="contact.html"><p>Contact Us</p></a>
+  </div>
+  <div class="container">
+    <p>© 2025 JuiceCo. All Rights Reserved.</p>
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
